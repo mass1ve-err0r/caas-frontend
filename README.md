@@ -1,6 +1,12 @@
 # CAAS UI
 > Pure Vue3 (JS) frontend for CAAS
 
+
+> [!NOTE]
+> This is the UI only.<br>
+> The backend can be found [HERE](https://github.com/mass1ve-err0r/caas)
+
+
 ## Setup
 
 Requires Node.js 20.19+ or 22.12+ (Vite 7).
